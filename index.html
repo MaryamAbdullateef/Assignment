@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Number 1
+        let array=[1,2,3,4,5,6,7,8,9,10];
+        let right=array.map(y=>y*2);
+         console.log(right);
+        //  Number2
+
+        let studentScore=[45,67,89,34,90,76,54];
+        let theScore=studentScore.filter(p=>p>60);
+        console.log(theScore);
+        // Number3
+        let reducedScore=studentScore.reduce((add,n) => add+n,0);
+        console.log(reducedScore);
+        // Number4
+
+       let Fruits = ["apple" ,"banana", "mango" ,"orange" ,"pear"];
+        console.log(Fruits.slice(0, 3));
+// Number5
+      Fruits.splice(2,1,'grape');
+      console.log(Fruits);
+    //   Number6
+    let curiousStudent=studentScore.find(c=>c>80);
+    console.log(curiousStudent);
+    // Number7
+    Fruits.forEach(Fruits =>{
+        console.log(Fruits.toUpperCase())
+    })
+// Number8
+let name=["John" ,"Jane","Mark","Mary"];
+console.log(name.includes ('Mark'));
+// Number9
+let newArray= array.sort((g,k)=>g-k);
+console.log(newArray);
+// Number10
+let vit1=["red","blue"];
+let vit2=["green","yellow"];
+console.log(vit1.concat(vit2));
+
+    </script>
+    
+</body>
+</html>
